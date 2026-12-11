@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1198,
+  "structure": "umbrella",
+  "slug": "ipswichretainingwalls-110",
+  "project": "retaining-wall-construction-ipswich-maintenance-bd5e44e0650c159",
+  "parent_t1_ref": "ipswichretainingwalls-154",
+  "node_role": "feeder",
+  "money_target": "ipswichretainingwalls.com",
+  "primary_kw": "retaining wall construction ipswich maintenance",
+  "intended_url": "https://aumedia.neocities.org/retaining-wall-construction-ipswich-maintenance-bd5e44e0650c159/",
+  "tier": "T2",
+  "writeback_nonce": "372c2221f173bd02",
+  "links": [
+    {
+      "target_url": "https://sitesau.github.io/ipswichretainingwalls-154/",
+      "anchor": "Retaining Wall Construction Ipswich: Construction Scope",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "topical"
+    }
+  ]
+}
